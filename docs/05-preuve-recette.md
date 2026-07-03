@@ -5,8 +5,8 @@
 - Workflow concerné : 03-promote.yml
 - Environnement GitHub : recette
 - Tag source validé : latest
-- Digest observé : sha256:c7fd9f4c087153756a09c682e6292388a51065539931af5b45171ecd191ea9d2
-- Lien du run : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28599858570
+- Digest observé : sha256:5d0cd67d12974461f89c1c2f6120b53ee1873e21acec51349b39277d245ed62f
+- Lien du run : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640199297
 
 ## Résultat
 

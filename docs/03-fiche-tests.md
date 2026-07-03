@@ -3,7 +3,7 @@
 ## Test automatisé GitHub Actions
 
 - Workflow concerné : 01-ci.yml
-- Lien vers le run réussi : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/24985970254
+- Lien vers le run réussi : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640014954
 - Ce qui est testé : présence des fichiers requis, syntaxe compose.yml, build Docker, réponse HTTP sur / et /version.json, présence du texte "Projet CICD"
 - Résultat : Success en 24s
 

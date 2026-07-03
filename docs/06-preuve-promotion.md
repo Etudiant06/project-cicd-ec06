@@ -6,7 +6,7 @@
 - Environnement GitHub : production-simulee
 - Tag source : latest
 - Tag cible : production-simulee
-- Lien du run : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28599858570
+- Lien du run : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640199297
 
 ## Point essentiel
 
@@ -22,6 +22,6 @@ docker push ghcr.io/etudiant06/project-cicd-ec06:production-simulee
 ## Preuve sans rebuild
 
 Le workflow ne contient aucune étape docker build. Il effectue uniquement un pull, un tag et un push. Le digest de l'image production-simulee est identique au digest de l'image source :
-sha256:c7fd9f4c087153756a09c682e6292388a51065539931af5b45171ecd191ea9d2
+sha256:5d0cd67d12974461f89c1c2f6120b53ee1873e21acec51349b39277d245ed62f
 
 Cela prouve que le contenu de l'image n'a pas changé entre la recette et la production-simulee. La promotion s'est terminée en quelques secondes avec le statut Success.

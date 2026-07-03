@@ -15,7 +15,7 @@ Ce projet met en place une chaîne CI/CD complète pour l'entreprise fictive Cat
 
 ## 3. Conteneurisation C12
 
-Le Dockerfile utilise l'image de base nginx:alpine (légère et sécurisée) et copie le contenu du dossier site/ dans le répertoire servi par Nginx. L'image est construite de façon reproductible : le même Dockerfile produit toujours la même image à partir du même code.
+Le Dockerfile utilise l'image de base nginx:1.27-alpine (légère et sécurisée) et copie le contenu du dossier site/ dans le répertoire servi par Nginx. L'image est construite de façon reproductible : le même Dockerfile produit toujours la même image à partir du même code.
 
 Le test local a été réalisé avec Docker Desktop sur Windows :
 - Build : docker build -t projet-cicd-nginx:local .
@@ -45,12 +45,12 @@ Les trois workflows GitHub Actions automatisent l'intégralité de la chaîne. L
 ## 7. Preuves
 
 - Dépôt GitHub : https://github.com/Etudiant06/project-cicd-ec06
-- Run 01 CI Build et test : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28599348170
-- Run 02 Publication GHCR : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28599350379
-- Run 03 Promotion : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28599858570
+- Run 01 CI Build et test : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640014954
+- Run 02 Publication GHCR : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640015023
+- Run 03 Promotion : https://github.com/Etudiant06/project-cicd-ec06/actions/runs/28640199297
 - Image GHCR : ghcr.io/etudiant06/project-cicd-ec06
-- Tag : latest / sha-6acddaa
-- Digest : sha256:c7fd9f4c087153756a09c682e6292388a51065539931af5b45171ecd191ea9d2
+- Tag : latest / sha-3e8fc15
+- Digest : sha256:5d0cd67d12974461f89c1c2f6120b53ee1873e21acec51349b39277d245ed62f
 
 ## 8. Difficultés et apprentissages
 
